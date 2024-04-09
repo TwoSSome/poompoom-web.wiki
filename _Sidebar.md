@@ -1,6 +1,6 @@
 <h1>Gift</h1>
 <details>
-  <summary>📚Document</summary>
+  <summary>📚Project Document</summary>
   <ul>
     <li>기능 명세서</li>
     <li>사용자 시나리오</li>
