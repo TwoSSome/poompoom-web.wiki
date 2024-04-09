@@ -40,8 +40,8 @@ gradle
 
 ### ER 다이어그램
 
-[Untitled](https://www.notion.so/DB-74f3d14ceb7d46f1affc173f13999aa2?pvs=4#2929783fa471451b95c7364d0c44b51d)
+![Untitled](https://www.notion.so/DB-74f3d14ceb7d46f1affc173f13999aa2?pvs=4#2929783fa471451b95c7364d0c44b51d)
 
-[Untitled](https://www.notion.so/DB-74f3d14ceb7d46f1affc173f13999aa2?pvs=4#1f8ca94c136545bc851131a0d725fb68)
+![Untitled](https://www.notion.so/DB-74f3d14ceb7d46f1affc173f13999aa2?pvs=4#1f8ca94c136545bc851131a0d725fb68)
 
 속성은 추후 추가될수 있으므로 공란으로
