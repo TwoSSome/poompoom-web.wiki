@@ -10,7 +10,7 @@
   <summary>📝Meeting</summary>
   <ul>
     <li><a href="https://github.com/TwoSSome/FE/wiki/%231-%ED%9A%8C%EC%9D%98%EB%A1%9D">#1 회의록</a></li>
-    <li>#2 회의록</li>
+    <li><a href="https://github.com/TwoSSome/FE/wiki/%232-%ED%9A%8C%EC%9D%98%EB%A1%9D">#2 회의록</a></li>
     <li>#3 회의록</li>
     <li>#4 회의록</li>
     <li>#5 회의록</li>
