@@ -21,7 +21,7 @@ HTML/CSS, JavaScript, TypeScript, React, React-Hook
 vite(번들링 툴)
 
 ### 나중에 상태 관리
-: Redux, Recoil
+: Redux, Recoil, Zustand
 
 ---
 
