@@ -14,15 +14,7 @@ eslint, prettier
 
 ### 기술 스택
 
-css/html(시맨틱) 
-
-reactJS
-
-javascript
-
-typescript
-
-react-hook
+HTML/CSS, JavaScript, TypeScript, React, React-Hook
 
 ### 빌드 도구
 
@@ -33,9 +25,9 @@ vite(번들링 툴)
 
 ---
 
-- 🤔 주제에 따라 : unity
+- 🤔 주제에 따라 : Unity
 
-- 능숙하지 않은 기술: reactQuery, docker
+- 능숙하지 않은 기술: React-Query, Docker
 
 - 사용하지 않을 기술: GraphQL, Next.js
 
