@@ -1,9 +1,4 @@
 <h1>Gift</h1>
-<h2>소개</h2>
-<ul>
-  <li>기능 명세서</li>
-  <li>사용자 시나리오</li>
-</ul>
 <details>
   <summary>📚Project Document</summary>
   <ul>
