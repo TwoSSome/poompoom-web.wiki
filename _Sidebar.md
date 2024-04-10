@@ -2,8 +2,8 @@
 <details>
   <summary>📚Project Document</summary>
   <ul>
-    <li>기능 명세서</li>
-    <li>사용자 시나리오</li>
+    <li><a href="">기능 명세서</a></li>
+    <li><a href="https://github.com/TwoSSome/FE/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4">사용자 시나리오</a></li>
   </ul>
 </details>
 <h2>📝Meeting</h2>
