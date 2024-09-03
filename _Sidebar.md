@@ -1,12 +1,4 @@
 <h1>poompoom</h1>
-<ul>
-  <li>
-    <a
-      href="https://docs.google.com/spreadsheets/d/1zO2bmWicRveQhC2fOH7X-kvuyKIWDyajWUt0UgCWkP4/edit#gid=0"
-      >이슈 간트차트</a
-    >
-  </li>
-</ul>
 <details>
   <summary>📚Project Document</summary>
   <ul>
