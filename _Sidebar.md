@@ -19,7 +19,7 @@
 <h2>✅Technical Issue</h2>
 <ul>
   <li>
-      <a href="https://github.com/TwoSSome/poompoom-web/wiki/FE-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">웹 브라우저 상에서 HTTPS/HTTP 통신 불가 (Mixed Content 차단)</a>
+      <a href="https://github.com/TwoSSome/poompoom-web/wiki/%EC%9B%B9-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EC%83%81%EC%97%90%EC%84%9C-HTTPS-HTTP-%ED%86%B5%EC%8B%A0-%EB%B6%88%EA%B0%80-(Mixed-Content-%EC%B0%A8%EB%8B%A8)">웹 브라우저 상에서 HTTPS/HTTP 통신 불가 (Mixed Content 차단)</a>
   </li>
   <li>
       <a href="https://github.com/TwoSSome/poompoom-web/wiki/BE-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">Grid로 구성된 리뷰글이 디스플레이 크기에 따라 뭉개지는 현상 발생</a>
