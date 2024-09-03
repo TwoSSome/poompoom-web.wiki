@@ -24,7 +24,19 @@
     </li>
   </ul>
 </details>
-<h2>📝기록</h2>
+<h2>✅Technical Issue</h2>
+<ul>
+  <li>
+      <a href="https://github.com/TwoSSome/poompoom-web/wiki/FE-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">웹 브라우저 상에서 HTTPS/HTTP 통신 불가 (Mixed Content 차단)</a>
+  </li>
+  <li>
+      <a href="https://github.com/TwoSSome/poompoom-web/wiki/BE-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">Grid로 구성된 리뷰글이 디스플레이 크기에 따라 뭉개지는 현상 발생</a>
+  </li>
+  <li>
+      <a href="https://github.com/TwoSSome/poompoom-web/wiki/BE-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">50KB 이상 이미지 번들링 속도가 느려지는 현상 발생</a>
+  </li>
+</ul>
+<h2>✅기록</h2>
 <details>
   <summary>📝트랙별 회의</summary>
   <ul>
