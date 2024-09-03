@@ -2,6 +2,8 @@
 
 [일정 간트차트](https://docs.google.com/spreadsheets/d/1zO2bmWicRveQhC2fOH7X-kvuyKIWDyajWUt0UgCWkP4/edit#gid=0)
 
+<br/>
+
 <h2>✅Technical Issue</h2>
 <ul>
   <li>
