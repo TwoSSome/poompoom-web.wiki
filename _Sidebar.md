@@ -24,22 +24,15 @@
     </li>
   </ul>
 </details>
-<h2>📝Meeting</h2>
-<details>
-  <summary>📝회의</summary>
-  <ul>
-    <li>기능 명세서</li>
-    <li>사용자 시나리오</li>
-  </ul>
-</details>
+<h2>📝기록</h2>
 <details>
   <summary>📝트랙별 회의</summary>
   <ul>
-    <li>https://github.com/TwoSSome/poompoom-web/wiki/BE-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D
-        <a href="https://github.com/TwoSSome/poompoom-web/wiki/FE-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">FE 기술스택</a>
+    <li>
+        <a href="https://github.com/TwoSSome/poompoom-web/wiki/FE-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">FE</a>
     </li>
     <li>
-        <a href="https://github.com/TwoSSome/poompoom-web/wiki/BE-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">BE 기술스택</a>
+        <a href="https://github.com/TwoSSome/poompoom-web/wiki/BE-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">BE</a>
     </li>
   </ul>
 </details>
