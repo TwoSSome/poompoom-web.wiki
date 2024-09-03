@@ -35,7 +35,9 @@
 <details>
   <summary>📝트랙별 회의</summary>
   <ul>
-    <li>기능 명세서</li>
+    <li>
+        <a href="https://github.com/TwoSSome/poompoom-web/wiki/FE-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">FE 기술스택</a>
+    </li>
     <li>사용자 시나리오</li>
   </ul>
 </details>
